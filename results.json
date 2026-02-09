@@ -1,0 +1,77 @@
+[
+  {
+    "variant": "itr1",
+    "instance_name": "sample_small",
+    "status": "OPTIMAL",
+    "objective": 2.0,
+    "objective_sense": "N/A",
+    "runtime_seconds": null,
+    "mip_gap": 0.0,
+    "nodes_explored": null,
+    "variables_count": 6,
+    "constraints_count": 2,
+    "instance": {
+      "nodes": 2,
+      "items": 1,
+      "budget": 1
+    },
+    "selected_nodes": [
+      0,
+      1
+    ],
+    "selected_count": 2,
+    "selection_rate": 1.0,
+    "solver_info": {
+      "status_code": "OptimizationStatus.OPTIMAL",
+      "solver_name": "CBC"
+    },
+    "variable_stats": {
+      "total_vars": 6,
+      "vars_with_value": 6,
+      "min_value": 0.0,
+      "max_value": 1.0,
+      "sum_values": 2.0
+    }
+  },
+  {
+    "variant": "itr2",
+    "instance_name": "sample_small",
+    "status": "OPTIMAL",
+    "objective": 0.0,
+    "objective_sense": "N/A",
+    "runtime_seconds": null,
+    "mip_gap": Infinity,
+    "nodes_explored": null,
+    "variables_count": 6,
+    "constraints_count": 3,
+    "instance": {
+      "nodes": 2,
+      "items": 1,
+      "budget": 1
+    },
+    "selected_nodes": [],
+    "selected_count": 0,
+    "selection_rate": 0.0,
+    "total_supply": 0,
+    "total_cost": 0,
+    "budget_remaining": 1,
+    "solver_info": {
+      "status_code": "OptimizationStatus.OPTIMAL",
+      "solver_name": "CBC"
+    },
+    "variable_stats": {
+      "total_vars": 6,
+      "vars_with_value": 6,
+      "min_value": 0.0,
+      "max_value": 0.0,
+      "sum_values": 0.0
+    }
+  },
+  {
+    "variant": "project",
+    "instance_name": "sample_small",
+    "status": "ERROR",
+    "error": "name 'yalu' is not defined",
+    "error_type": "NameError"
+  }
+]
