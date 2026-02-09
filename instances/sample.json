@@ -1,0 +1,18 @@
+{
+  "name": "sample_small",
+  "description": "Small sample instance with 2 nodes and 1 item (for testing)",
+  "d": [
+    [1],
+    [0]
+  ],
+  "cost": [1, 1],
+  "costi": [1, 1],
+  "costs": [0, 0],
+  "allowed": [1, 1],
+  "demand": [
+    [1],
+    [2]
+  ],
+  "budget": 1,
+  "M": 10
+}

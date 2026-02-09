@@ -1,0 +1,107 @@
+[
+  {
+    "variant": "itr1",
+    "instance_name": "sample_9node",
+    "status": "OPTIMAL",
+    "objective": 2.0,
+    "objective_sense": "N/A",
+    "runtime_seconds": null,
+    "mip_gap": 0.0,
+    "nodes_explored": null,
+    "variables_count": 27,
+    "constraints_count": 9,
+    "instance": {
+      "nodes": 9,
+      "items": 10,
+      "budget": 3
+    },
+    "selected_nodes": [
+      0,
+      6
+    ],
+    "selected_count": 2,
+    "selection_rate": 0.2222,
+    "solver_info": {
+      "status_code": "OptimizationStatus.OPTIMAL",
+      "solver_name": "CBC"
+    },
+    "variable_stats": {
+      "total_vars": 27,
+      "vars_with_value": 27,
+      "min_value": 0.0,
+      "max_value": 1.0,
+      "sum_values": 2.0
+    }
+  },
+  {
+    "variant": "itr2",
+    "instance_name": "sample_9node",
+    "status": "OPTIMAL",
+    "objective": 26.0,
+    "objective_sense": "N/A",
+    "runtime_seconds": null,
+    "mip_gap": 0.0,
+    "nodes_explored": null,
+    "variables_count": 27,
+    "constraints_count": 10,
+    "instance": {
+      "nodes": 9,
+      "items": 10,
+      "budget": 3
+    },
+    "selected_nodes": [
+      1
+    ],
+    "selected_count": 1,
+    "selection_rate": 0.1111,
+    "total_supply": 28,
+    "total_cost": 2,
+    "budget_remaining": 1,
+    "solver_info": {
+      "status_code": "OptimizationStatus.OPTIMAL",
+      "solver_name": "CBC"
+    },
+    "variable_stats": {
+      "total_vars": 27,
+      "vars_with_value": 27,
+      "min_value": 0.0,
+      "max_value": 1.0,
+      "sum_values": 1.0
+    }
+  },
+  {
+    "variant": "project",
+    "instance_name": "sample_9node",
+    "status": "OPTIMAL",
+    "objective": 8.95,
+    "objective_sense": "N/A",
+    "runtime_seconds": null,
+    "mip_gap": 0.0,
+    "nodes_explored": null,
+    "variables_count": 216,
+    "constraints_count": 235,
+    "instance": {
+      "nodes": 9,
+      "items": 10,
+      "budget": 3
+    },
+    "selected_nodes": [
+      0
+    ],
+    "selected_count": 1,
+    "selection_rate": 0.1111,
+    "total_capacity": 1.0,
+    "total_supply": 10.0,
+    "solver_info": {
+      "status_code": "OptimizationStatus.OPTIMAL",
+      "solver_name": "CBC"
+    },
+    "variable_stats": {
+      "total_vars": 216,
+      "vars_with_value": 216,
+      "min_value": 0.0,
+      "max_value": 10.0,
+      "sum_values": 32.0
+    }
+  }
+]
